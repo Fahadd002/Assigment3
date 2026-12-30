@@ -1,7 +1,5 @@
 # EventHive
 
-> **Batch 8 · Assignment 3 · PostgreSQL**
-
 EventHive is a PostgreSQL database project for event organizers and ticket bookings. It stores users, events, and bookings, and answers practical questions such as which events have never received a booking and how much each popular event has earned.
 
 The project demonstrates relational design, primary and foreign keys, constraints, joins, existence checks, filtering, grouping, and aggregate reports.
